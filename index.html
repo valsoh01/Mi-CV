@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Presentación Valentina Solís.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+    <title>CV | Valentina Solís</title>
+</head>
+
+<body>
+
+    <header>
+    <div class="presentacion">
+
+        <img src="imagenes/Yop.jpeg" alt="Foto de perfil" class="foto-perfil">
+        <div class="datos-presentacion">
+            <h1>Valentina Solís Holguin</h1>
+            <p>Una administradora de empresas, aprendiendo sobre desarrollo de software, con interés y gusto por el Front-End.</p>
+            <nav aria-label="Menú">
+                <ul class="menu">
+                    <li><a href="#Perfil">Perfil</a></li>
+                    <li><a href="#Formación">Formación</a></li>
+                    <li><a href="#Habilidades">Habilidades</a></li>
+                    <li><a href="#Proyectos">Proyectos</a></li>
+                    <li><a href="#Contacto">Contacto</a></li>
+                    <li><a href="#Consulta">Consulta</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </div>
+</header>
+    <main>
+        <section id="Perfil">
+            <h2>PERFIL</h2>
+            <p>Soy administradora de empresas y estoy explorando un nuevo camino en el mundo de la programación y la tecnología. Me caracterizo por ser una persona creativa, responsable y con gran capacidad de adaptación. Me interesa el diseño, el desarrollo web y la posibilidad de transformar ideas en soluciones digitales.</p>
+            <p>Tengo facilidad para aprender y enfrentar nuevos desafíos. Estoy comprometida con mi crecimiento personal y profesional, buscando fortalecer continuamente mis habilidades y conocimientos en el ámbito del desarrollo de software.</p>
+        </section>
+    
+        <section id="Formación">
+            <h2>FORMACIÓN</h2>
+            <div class="tabla-formacion">  
+            <table> 
+                <caption>Mi trayectoria académica</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Período</th>    
+                        <th scope="col">Experiencia</th>
+                        <th scope="col">Aprendizaje</th>
+                    </tr>
+                </thead>
+                <tbody>
+                   <tr>
+                       <td>2021 - 2025</td>
+                       <td>Administración de Empresas - Institución Universitaria Politecnico GranColombiano </td>
+                       <td>Gestión administrativa, organización, planeación y resolución de problemas</td>
+                   </tr>
+                   <tr>
+                       <td>2026 - En curso </td>
+                       <td>Técnico Laboral en Análisis y Desarrollo de Software - CENSA </td>
+                       <td>Fundamentos de programación, HTML, CSS, Python, C# y bases de datos.</td>
+                   </tr>
+                </tbody>  
+            </table>   
+            </div>       
+        </section>
+    
+        <section id="Habilidades">
+            <h2>HABILIDADES</h2>
+            <ul>
+                <li>Desarrollo básico con HTML, CSS, Python y C#.</li>
+                <li>Desarrollo de aplicaciones básicas.</li>
+                <li>Diseño de interfaces de usuario.</li>
+                <li>Manejo básico de bases de datos.</li>
+                <li>Creatividad e innovación en el desarrollo de soluciones digitales.</li>
+                <li>Capacidad de análisis y resolución de problemas.</li>
+                <li>Pensamiento lógico y crítico.</li>
+                <li>Responsabilidad, compromiso, organización y atención al detalle.</li>
+                <li>Habilidades para trabajar en equipo y colaborar en proyectos de desarrollo de software.</li>
+                <li>Adaptabilidad a nuevos entornos y aprendizaje autónomo</li>
+                <li>Facilidad para transformar ideas en propuestas creativas, iniciativa y disposición para asumir nuevos retos.</li>
+            </ul>
+        </section>    
+
+        <section id="Proyectos">
+            <h2>MIS PROYECTOS</h2>
+            <div class="contenedor-Proyectos">
+                <div class="Proyectos">
+                    <h3>Proyecto 1: Sistema de Inscripción a Torneos de Fútbol ⚽</h3>
+                    <p>Desarrollé un sistema de inscripción a torneos de fútbol utilizando C# en Visual Studio. El proyecto permite gestionar el proceso de inscripción de participantes a torneos de fútbol, facilitando el registro, almacenamiento y administración de la información para gestionar su participación de manera eficiente. Implementé formularios interactivos y validación de datos para garantizar una experiencia de usuario fluida.</p>
+                    <p><strong> Tecnologías utilizadas:</strong> C#, Visual Studio, MySQL</p>
+                    <p><a href="https://github.com/valsoh01/Sistema-de-Inscripci-n-a-Torneos-de-F-tbol-" target="_blank">Ver Repositorio en GitHub</a></p>
+                </div>
+
+            <div class="Proyectos">
+                    <h3>Proyecto 2: Sistema de Gestión Académica 🎓</h3>
+                    <p>Desarrollé un sistema de gestión académica utilizando C# en Visual Studio. El proyecto permite registrar estudiantes, matricular materias, actualizar información e ingresar calificaciones, facilitando la administración y organización de los procesos académicos..</p>
+                    <p><strong> Tecnologías utilizadas:</strong> C#, Visual Studio, MySQL</p>
+                    <a href="https://github.com/valsoh01/Sistema-de-Gesti-n-Acad-mica" target="_blank">Ver Repositorio en GitHub</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="Consulta">
+    <h2>CONSULTA</h2>
+
+    <p>
+        ¿Te interesa conocer más sobre alguno de mis proyectos? <br> Selecciona el proyecto y el tema que deseas consultar.
+    </p>
+
+    <form action="consulta.html" method="get">
+        <fieldset class="grupo-opciones">
+            <legend>Selecciona un proyecto</legend>
+
+            <label>
+                <input type="radio" name="proyecto"
+                value="Sistema de Inscripción a Torneos de Fútbol" required>
+                Sistema de Inscripción a Torneos de Fútbol
+            </label>
+
+            <label>
+                <input type="radio" name="proyecto"
+                value="Sistema de Gestión Académica">
+                Sistema de Gestión Académica
+            </label>
+        </fieldset>
+
+<fieldset class="grupo-opciones">
+    <legend>¿Qué tema te interesa?</legend>
+
+    <label>
+        <input type="checkbox" name="tema" value="Diseño">
+        Diseño
+    </label>
+
+    <label>
+        <input type="checkbox" name="tema" value="Desarrollo">
+        Desarrollo
+    </label>
+
+    <label>
+        <input type="checkbox" name="tema" value="Aprendizaje">
+        Aprendizaje
+    </label>
+
+    <label>
+        <input type="checkbox" name="tema" value="Tecnologías utilizadas">
+        Tecnologías utilizadas
+    </label>
+</fieldset>
+        <button type="submit">Enviar consulta</button>
+
+    </form>
+</section>
+<section id="Contacto">
+            <h2>CONTACTO</h2>
+            <p>¡Contáctame para más información!</p>
+
+            <p>
+                📞 Teléfono: +57 322-592-3120 |
+                ✉️ Correo: vsolish0104@gmail.com |
+                💻 GitHub: <a href="https://github.com/valsoh01" target="_blank">https://github.com/valsoh01</a>
+            </p>
+        </section>
+
+    </main>
+    <footer>
+    <p>© 2026 Valentina Solís. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,343 @@
+
+/* ENCABEZADO */
+
+header {
+    text-align: center;
+    background-color: #e2b9eb;
+    background-image: linear-gradient(50deg, #9c7cb1, #d2c3da);
+}
+
+/* IMÁGENES */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin-inline: 0;
+}
+
+/* PRESENTACIÓN*/
+
+.presentacion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.foto-perfil {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top;
+    border: 3px solid #a36aaf;
+    flex-shrink: 0;
+}
+
+.datos-presentacion {
+    text-align: center;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 15px;
+    padding: 0;
+}
+
+.menu li:not(:last-child)::after {
+    content: "|";
+    margin-left: 10px;
+    color: #a36aaf;
+}
+
+.menu a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #5b4265;
+    text-decoration: none;
+    border-radius: 7px;
+    box-shadow: inset 0 -7px 0 #f0adfd;
+}
+
+.menu a:hover {
+    color: #ffffff;
+}
+
+/* TIPOGRAFÍA GENERAL */
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 30px;
+    padding: 30px;
+    background-color: #FFF5FA;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #460b55;
+    font-weight: 700;
+}
+
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    color: #80518c;
+    font-weight: 700;
+    text-align: center;
+}
+
+h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    color: #000000;
+    font-weight: 600;
+}
+
+span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    color: #000000;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #000000;
+}
+li {
+    font-size: 15px;
+    line-height: 1.7;
+    text-align: center;
+
+    }
+ul{
+    list-style-type: none;
+    padding: 0;
+}    
+    
+/* PROYECTOS */
+
+.contenedor-Proyectos {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.Proyectos {
+    background-color: #f2d4f8;
+    padding: 20px;
+    border-radius: 15px;
+    flex: 1 1 300px;
+    max-width: 400px;
+    min-width: 0;
+    margin: 20px 0;
+}
+
+.Proyectos h3 {
+    color: #5b4265;
+}
+
+.Proyectos p {
+    color: #444;
+    line-height: 1.6;
+}
+
+.Proyectos a {
+    color: #7b4d91;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.Proyectos a:hover {
+    text-decoration: underline;
+}
+
+/* TABLA DE FORMACIÓN */
+
+.tabla-formacion {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+.tabla-formacion table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.tabla-formacion caption {
+    font-weight: 700;
+    color: #80518c;
+    padding: 10px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #d2c3da;
+    text-align: left;
+}
+
+th {
+    background-color: #f2d4f8;
+    color: #5b4265;
+}
+
+#Formación {
+    background-color: #F2D4F8;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 25px 15px;
+}
+
+/* CONTACTO */
+
+#Contacto a {
+    color: #a36aaf;
+    text-decoration: none;
+}
+
+#Contacto a:hover {
+    text-decoration: underline;
+}
+
+#Contacto p {
+    text-align: center;
+}
+
+/* FORMULARIO DE CONSULTA */
+
+#Consulta {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+#Consulta form {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #f2d4f8;
+    border-radius: 15px;
+}
+
+.grupo-opciones {
+    border: 1px solid #a36aaf;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.grupo-opciones legend {
+    color: #80518c;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.grupo-opciones label {
+    display: block;
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+.grupo-opciones input[type="radio"],
+.grupo-opciones input[type="checkbox"] {
+    accent-color: #80518c;
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+#Consulta button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #80518c;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#Consulta button:hover {
+    background-color: #684075;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #d2c3da;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* ACCESIBILIDAD */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #80518c;
+    outline-offset: 3px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 375px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .menu {
+        gap: 10px;
+        padding: 0 10px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .contenedor-Proyectos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Proyectos {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .tabla-formacion table {
+        min-width: 550px;
+    }
+
+    #Consulta form {
+        padding: 18px;
+    }
+}

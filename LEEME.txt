@@ -1,0 +1,74 @@
+LEEME - PORTAFOLIO WEB
+Autora: Valentina Solís Holguin  
+Proyecto: Hoja de vida y portafolio web  
+Año: 2026
+
+1. Descripción del proyecto
+Este proyecto consiste en el desarrollo de un portafolio web personal que presenta mi perfil, trayectoria académica, habilidades y proyectos realizados durante mi proceso de formación en desarrollo de software.
+El sitio fue construido utilizando HTML y CSS, con un diseño adaptable a diferentes tamaños de pantalla.
+
+2. Archivos del proyecto
+
+-index.html: página principal del portafolio.
+-consulta.html: página de confirmación del formulario.
+-estilos.css: archivo que contiene los estilos y el diseño visual.
+-imagenes/: carpeta que contiene los recursos gráficos utilizados en la página.
+
+3. Funcionamiento del formulario
+
+El formulario permite seleccionar uno de los proyectos publicados en el portafolio y uno o varios temas de interés.
+
+Los datos se envían utilizando el método GET y se dirigen al archivo consulta.html.
+
+Ejemplo de consulta enviada
+
+?proyecto=Sistema+de+Inscripci%C3%B3n+a+Torneos+de+F%C3%BAtbol&tema=Dise%C3%B1o&tema=Desarrollo
+
+Explicación de los datos
+
+-proyecto: identifica el proyecto seleccionado por el usuario.
+-tema: identifica los temas de interés seleccionados.
+-El símbolo '&' separa los diferentes parámetros.
+-Cuando se seleccionan varios temas, el parámetro tema aparece varias veces.
+
+El método GET permite visualizar los datos enviados en la dirección del navegador. Esta versión es una demostración académica y no almacena información en una base de datos.
+
+4. ¿Cómo funcionaría el envío mediante POST?
+
+Si el formulario utilizara el método POST, los datos se enviarían a un archivo o servicio del servidor, en lugar de aparecer en la dirección del navegador.
+
+El servidor recibiría los datos, validaría la información, identificaría el proyecto y los temas seleccionados y, si fuera necesario, los guardaría en una base de datos. Finalmente, podría mostrar un mensaje de confirmación al usuario.
+
+Para implementar este funcionamiento sería necesario contar con un servidor y desarrollar la lógica correspondiente.
+
+5. Pruebas realizadas
+
+- Se verificó la navegación entre las secciones del portafolio.
+- Se revisaron los enlaces de los proyectos.
+- Se comprobó la presentación de la tabla de formación.
+- Se verificó el funcionamiento de los controles del formulario.
+- Se revisó la adaptación del diseño a diferentes tamaños de pantalla.
+
+6.Estructura HTML
+
+En HTML los elementos se organizan mediante una estructura jerárquica, similar a un árbol.
+Un elemento padre es aquel que contiene uno o varios elementos dentro de él. Los elementos que están directamente contenidos dentro de otro se llaman hijos.
+Por ejemplo:
+
+<html> es el elemento principal y contiene a <head> y <body>.
+
+<head> contiene elementos como <meta>, <title> y <link>.
+
+<body> contiene los elementos visibles de la página.
+
+<header> contiene la presentación personal y el menú de navegación.
+
+<main> es el elemento padre de las secciones principales del portafolio.
+
+<section> contiene los títulos, párrafos, tablas, listas y demás información de cada apartado.
+
+<footer> contiene la información del pie de página.
+
+7. Observaciones
+
+El proyecto corresponde a un sitio web estático desarrollado con fines académicos. El formulario permite demostrar el envío de información mediante GET, pero no almacena datos de manera permanente.
